@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Built with Kotlin 2.5.0. `serialkompat-annotations` no longer publishes the `macosX64`, `watchosArm32`, `watchosX64` and `tvosX64` targets, because Kotlin 2.5.0 removed them (see https://kotl.in/native-targets-tiers). Apple Silicon and the other targets are unchanged.
+
 ## [0.5.0] - 2026-11-12
 
 ### Fixed
